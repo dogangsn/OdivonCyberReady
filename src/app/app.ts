@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { SeoService } from './core/seo/seo.service';
 import { VersionStore } from './core/version/version-store';
 
 @Component({
@@ -28,7 +29,9 @@ import { VersionStore } from './core/version/version-store';
 })
 export class App {
   readonly version = inject(VersionStore);
+  private readonly seo = inject(SeoService);
   constructor() {
     this.version.start();
+    this.seo.start();
   }
 }

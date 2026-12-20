@@ -1,0 +1,17 @@
+{
+  "name": "OdivonCyberReady",
+  "short_name": "CyberReady",
+  "description": "NIS2, ISO 27001 ve KVKK odaklı kurumsal siber dayanıklılık ve uyumluluk operasyon platformu.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#6d28d9",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}

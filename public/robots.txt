@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /overview
+Disallow: /assets
+Disallow: /controls
+Disallow: /vulnerabilities
+Disallow: /incidents
+Disallow: /recovery
+Disallow: /activity
+Disallow: /settings
+
+Sitemap: https://cyberready.odivon.com/sitemap.xml
