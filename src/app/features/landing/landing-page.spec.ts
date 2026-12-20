@@ -22,6 +22,19 @@ describe('LandingPage', () => {
     expect(el.textContent).toContain('Kurtarma ve İş Sürekliliği');
   });
 
+  it('switches interactive hero command preview tabs', () => {
+    const fixture = TestBed.createComponent(LandingPage);
+    fixture.detectChanges();
+    const component = fixture.componentInstance;
+    expect(component.activePreviewTab()).toBe('radar');
+    component.activePreviewTab.set('vulnerabilities');
+    fixture.detectChanges();
+    expect((fixture.nativeElement as HTMLElement).textContent).toContain('CVE-2026-1842');
+    component.activePreviewTab.set('recovery');
+    fixture.detectChanges();
+    expect((fixture.nativeElement as HTMLElement).textContent).toContain('INC-2026-084');
+  });
+
   it('toggles FAQ items cleanly', () => {
     const fixture = TestBed.createComponent(LandingPage);
     fixture.detectChanges();

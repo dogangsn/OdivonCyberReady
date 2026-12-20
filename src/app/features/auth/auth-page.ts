@@ -11,19 +11,34 @@ import { PRODUCT } from '../../domain/product-manifest';
   template: `
     <main class="min-h-screen bg-slate-950 text-white lg:grid lg:grid-cols-[1.08fr_.92fr]">
       <section
-        class="relative hidden overflow-hidden bg-gradient-to-br from-violet-700 via-indigo-800 to-slate-950 p-12 lg:flex lg:flex-col lg:justify-between"
+        class="relative hidden overflow-hidden bg-[#060916] p-12 lg:flex lg:flex-col lg:justify-between"
       >
+        <div aria-hidden="true" class="odv-cyber-grid pointer-events-none absolute inset-0 opacity-50"></div>
         <div
-          class="absolute -start-20 top-20 size-80 rounded-full bg-fuchsia-400/20 blur-3xl"
+          aria-hidden="true"
+          class="pointer-events-none absolute -start-24 top-12 size-96 rounded-full bg-violet-600/25 blur-3xl"
         ></div>
-        <div class="relative flex items-center gap-3">
-          <span class="grid size-11 place-items-center rounded-2xl bg-white/15"
-            ><span class="material-symbols-rounded">verified_user</span></span
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute -bottom-24 end-0 size-80 rounded-full bg-cyan-500/15 blur-3xl"
+        ></div>
+        <div class="relative flex items-center justify-between gap-3">
+          <a routerLink="/" class="flex items-center gap-3 text-white no-underline">
+            <span class="grid size-11 place-items-center rounded-2xl bg-gradient-to-br from-violet-500 via-indigo-600 to-cyan-500 shadow-lg shadow-violet-600/30"
+              ><span class="material-symbols-rounded" aria-hidden="true">verified_user</span></span
+            >
+            <div>
+              <strong class="text-xl">Odivon</strong
+              ><span class="block text-xs text-violet-200">{{ product.name }}</span>
+            </div>
+          </a>
+          <a
+            routerLink="/"
+            class="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-bold text-slate-200 transition hover:bg-white/10"
           >
-          <div>
-            <strong class="text-xl">Odivon</strong
-            ><span class="block text-xs text-violet-200">{{ product.name }}</span>
-          </div>
+            <span class="material-symbols-rounded directional-icon !text-base" aria-hidden="true">arrow_back</span>
+            Ana sayfa
+          </a>
         </div>
         <div class="relative max-w-2xl">
           <span
